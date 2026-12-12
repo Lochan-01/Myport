@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-void text-ink font-sans antialiased;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255,255,255,0.045) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+::selection { background: #ffb224; color: #08090a; }
+.mono { @apply font-mono; }
+.kbd {
+  @apply font-mono text-[11px] px-1.5 py-0.5 rounded border border-line bg-panel text-mute;
+}
+.section-label {
+  @apply font-mono text-xs uppercase tracking-[0.2em] text-mute;
+}
+.card {
+  @apply rounded-2xl border border-line bg-panel/80 backdrop-blur;
+}
+.link-u { @apply underline decoration-line underline-offset-4 hover:decoration-amber transition-colors; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
